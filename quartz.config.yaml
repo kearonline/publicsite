@@ -261,6 +261,9 @@ plugins:
       priority: 10
   - source: "@quartz-community/footer"
     enabled: true
+    options:
+      links:
+        Return to home: https://whoiskear.com
     layout:
       position: footer
       priority: 50
