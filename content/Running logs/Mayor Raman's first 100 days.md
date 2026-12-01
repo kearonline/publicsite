@@ -1,5 +1,5 @@
 ---
-title: Mayor Raman's first 100 days
+title: Mayor Raman's first 100 days ↗
 draft: false
 tags:
   - los-angeles

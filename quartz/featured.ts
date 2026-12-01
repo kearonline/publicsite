@@ -17,16 +17,12 @@ export const featuredConfig = {
       slug: "Running-logs/Mayor-Raman's-first-100-days",
     },
     {
-      slug: "Reference-libraries/Civic-engagement",
-      label: "Civic engagement methods",
-    },
-        {
-      slug: "Reference-libraries/Homeless-services",
-      label: "Homeless services ecosystem",
-    },
-        {
       slug: "Reference-libraries/Nonprofit-rolodex",
-      label: "Local nonprofit rolodex",
+      label: "Local nonprofit rolodex ↗",
+    },
+    {
+      slug: "Reference-libraries/Research-articles",
+      label: "Research article index ↗",
     },
     {
       slug: "Open-tools/Neighborhood-sign-generator",

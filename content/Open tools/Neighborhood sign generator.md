@@ -1,5 +1,5 @@
 ---
-title: Neighborhood sign generator
+title: Neighborhood sign generator ↗
 alias: neighborhood-sign
 tags:
   - los-angeles

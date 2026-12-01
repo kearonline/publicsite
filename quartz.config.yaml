@@ -173,6 +173,7 @@ plugins:
           "open-tools",
           "top-picks",
           "vault-cuts",
+          "web-outposts"
         ];
         const aSlug = (a.slugSegment || a.name || "").toLowerCase();
         const bSlug = (b.slugSegment || b.name || "").toLowerCase();
@@ -259,7 +260,7 @@ plugins:
       position: afterBody
       priority: 10
   - source: "@quartz-community/footer"
-    enabled: true
+    enabled: false
     options:
       links:
         Substack: https://substack.com/@kear
