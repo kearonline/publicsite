@@ -23,6 +23,16 @@
   border-radius: 4px;
 } */
 
+/* Collapse empty right sidebar so it doesn't create blank space above the footer */
+.right.sidebar:empty,
+#quartz-body > .right.sidebar:empty {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
 /* --- EXPLORER: COMPACT BRANCHING TREE + CHEVRONS --- */
 .explorer .explorer-content {
   overflow-x: hidden !important;
