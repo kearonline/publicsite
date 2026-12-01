@@ -260,11 +260,7 @@ plugins:
       position: afterBody
       priority: 10
   - source: "@quartz-community/footer"
-    enabled: false
-    options:
-      links:
-        Substack: https://substack.com/@kear
-        Instagram: https://www.instagram.com/kearthod/
+    enabled: true
     layout:
       position: footer
       priority: 50
