@@ -2,7 +2,6 @@
 title: 2025 in music
 tags:
   - music
-aliases: []
 published: 2025-12-31
 hideUpdated: true
 ---
@@ -322,7 +321,7 @@ hideUpdated: true
 </li>
 <li>
 
-**"0.107638888888889"** *greek*
+**"2am"** *greek*
 
 </li>
 <li>

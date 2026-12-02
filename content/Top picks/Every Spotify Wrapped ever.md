@@ -2,7 +2,6 @@
 title: Every Spotify Wrapped ever
 tags:
   - music
-  - best-of
 aliases: []
 published: 2026-12-02
 updated: 2026-12-02

@@ -2,7 +2,6 @@
 title: 2026 in film
 tags:
   - film
-aliases: []
 cssclasses:
   - countdown
 published: 2026-11-25
