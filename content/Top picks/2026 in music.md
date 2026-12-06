@@ -133,12 +133,12 @@ published: 2026-12-02
 </li>
 <li>
 
-**"Six Shot Morning"** *Fontaines D.C.*
+**"expectations"** *Olivia Rodrigo, Chappell Roan*
 
 </li>
 <li>
 
-**"expectations"** *Olivia Rodrigo, Chappell Roan*
+**"Marianne"** *Fontaines D.C.*
 
 </li>
 <li>
@@ -213,12 +213,12 @@ published: 2026-12-02
 </li>
 <li>
 
-**"Heaven"** *Arlo Parks*
+**"Sun Has Set"** *beabadoobee*
 
 </li>
 <li>
 
-**"Sun Has Set"** *beabadoobee*
+**"2SIDED"** *Arlo Parks*
 
 </li>
 <li>
