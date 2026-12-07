@@ -570,7 +570,27 @@ body:has(.embed-frame) .markdown-preview-view {
   color: var(--darkgray);
 }
 
-/* LEFT CARD BOTTOM: Dashed divider + Left-aligned Letterboxd Histogram */
+/* LEFT CARD CONTAINER BACKGROUND (spans rows 1–2 behind both header and transparent iframe) */
+.countdown-movie ol > li::after {
+  content: "";
+  grid-column: 1 / 3;
+  grid-row: 1 / 3;
+  z-index: -1;
+  background-color: color-mix(in srgb, var(--lightgray) 45%, var(--light));
+  border: 1px solid color-mix(in srgb, var(--gray) 32%, transparent);
+  border-left: 4px solid var(--secondary);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+/* Remove duplicate card background/borders from header so ::after provides one seamless card */
+.countdown-movie ol > li > p:first-child {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+/* LEFT CARD BODY: Transparent Letterboxd Histogram over the ::after card surface */
 .countdown-movie ol > li > iframe,
 .countdown-movie ol > li > *:not(:first-child):not(:has(img)) {
   grid-column: 1 / 3 !important;
@@ -582,16 +602,18 @@ body:has(.embed-frame) .markdown-preview-view {
   width: 100% !important;
   max-width: 100% !important;
   box-sizing: border-box;
-  background-color: color-mix(in srgb, var(--lightgray) 45%, var(--light));
-  border: 1px solid color-mix(in srgb, var(--gray) 32%, transparent);
-  border-top: none;
-  border-left: 4px solid var(--secondary);
-  border-radius: 0 0 6px 6px;
+  background: transparent !important;
+  background-color: transparent !important;
+  color-scheme: normal;
+  border: none !important;
+  border-radius: 0 !important;
   display: block;
 }
 
+/* Make the Letterboxd histogram iframe canvas transparent */
 .countdown-movie ol > li > iframe {
-  border-top: 1px dashed color-mix(in srgb, var(--gray) 28%, transparent);
+  background-color: transparent !important;
+  color-scheme: normal;
 }
 
 /* RIGHT CARD: Separate Poster Box matching Left Card's exact height */
