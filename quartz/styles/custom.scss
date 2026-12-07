@@ -104,8 +104,12 @@ code.blue {
   height: 0.58rem;
 }
 
-/* Subtle bottom divider lines between items */
-.explorer .explorer-content ul li:not(:has(.folder-container)),
+/* Subtle bottom divider lines ONLY under the text (never across the left tree gutter) */
+.explorer .explorer-content ul li:not(:has(.folder-container)) > a {
+  border-bottom: 1px solid color-mix(in srgb, var(--gray) 22%, transparent);
+  padding-bottom: 0.14rem !important;
+}
+
 .explorer .explorer-content .folder-container {
   border-bottom: 1px solid color-mix(in srgb, var(--gray) 22%, transparent);
 }
@@ -425,6 +429,13 @@ body:has(.embed-frame) .markdown-preview-view {
   }
 }
 
+/* Hide collapsed mobile explorer content so divider lines don't bleed onto the sides, without blocking open state */
+@media all and (max-width: 800px) {
+  .explorer.collapsed .explorer-content {
+    display: none !important;
+  }
+}
+
 /* custom-notice-callout */
 .callout[data-callout="notice"] {
   --color: var(--secondary);
@@ -482,6 +493,158 @@ body:has(.embed-frame) .markdown-preview-view {
 
 .callout[data-callout="notice"] .callout-content:empty {
   display: none !important;
+}
+
+/* --- MOVIE COUNTDOWN (CLEAN GRID + MATCHED HEIGHT + FULL POSTER) --- */
+.countdown-movie ol {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin-top: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  counter-reset: countdown-rank 26;
+}
+
+.countdown-movie ol > li {
+  counter-increment: countdown-rank -1;
+  position: relative;
+  isolation: isolate; /* Traps internal z-index inside the card so numbers never bleed over menus */
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 7.1rem;
+  grid-template-rows: auto 1fr;
+  column-gap: 0.85rem;
+  row-gap: 0;
+  align-items: stretch;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Rank number (25 down to 1) — sits inside left card, below sticky header */
+.countdown-movie ol > li::before {
+  content: counter(countdown-rank);
+  grid-area: 1 / 1;
+  align-self: start;
+  justify-self: start;
+  position: relative;
+  z-index: 1;
+  padding: 1rem 0 0 1.15rem;
+  font-family: "Courier Prime", "Victor Mono", monospace;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: var(--secondary);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* LEFT CARD TOP: Title & All-Small-Caps Director */
+.countdown-movie ol > li > p:first-child {
+  grid-column: 1 / 3 !important;
+  grid-row: 1 !important;
+  position: relative;
+  z-index: 0;
+  margin: 0 !important;
+  padding: 1rem 1.15rem 0.45rem 3.85rem !important;
+  font-size: 1.06rem;
+  line-height: 1.35;
+  color: var(--dark);
+  background-color: color-mix(in srgb, var(--lightgray) 45%, var(--light));
+  border: 1px solid color-mix(in srgb, var(--gray) 32%, transparent);
+  border-bottom: none;
+  border-left: 4px solid var(--secondary);
+  border-radius: 6px 6px 0 0;
+}
+
+.countdown-movie ol > li > p:first-child strong {
+  font-weight: 700;
+}
+
+.countdown-movie ol > li > p:first-child em {
+  font-style: normal;
+  font-variant: all-small-caps;
+  letter-spacing: 0.04em;
+  color: var(--darkgray);
+}
+
+/* LEFT CARD BOTTOM: Dashed divider + Left-aligned Letterboxd Histogram */
+.countdown-movie ol > li > iframe,
+.countdown-movie ol > li > *:not(:first-child):not(:has(img)) {
+  grid-column: 1 / 3 !important;
+  grid-row: 2 !important;
+  position: relative;
+  z-index: 0;
+  margin: 0 !important;
+  padding: 0.55rem 1.15rem 0.9rem 1.15rem !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+  background-color: color-mix(in srgb, var(--lightgray) 45%, var(--light));
+  border: 1px solid color-mix(in srgb, var(--gray) 32%, transparent);
+  border-top: none;
+  border-left: 4px solid var(--secondary);
+  border-radius: 0 0 6px 6px;
+  display: block;
+}
+
+.countdown-movie ol > li > iframe {
+  border-top: 1px dashed color-mix(in srgb, var(--gray) 28%, transparent);
+}
+
+/* RIGHT CARD: Separate Poster Box matching Left Card's exact height */
+.countdown-movie ol > li > p:has(img) {
+  grid-column: 3 !important;
+  grid-row: 1 / 3 !important;
+  align-self: stretch;
+  position: relative;
+  margin: 0 !important;
+  padding: 0.45rem !important;
+  background-color: color-mix(in srgb, var(--lightgray) 45%, var(--light));
+  border: 1px solid color-mix(in srgb, var(--gray) 32%, transparent);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.countdown-movie ol > li > p:has(img) img {
+  position: absolute !important;
+  top: 0.45rem !important;
+  left: 0.45rem !important;
+  width: calc(100% - 0.9rem) !important;
+  height: calc(100% - 0.9rem) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: contain;
+  border-radius: 4px;
+  display: block;
+}
+
+/* Mobile adjustments */
+@media all and (max-width: 600px) {
+  .countdown-movie ol > li {
+    grid-template-columns: auto minmax(0, 1fr) 6.2rem;
+    column-gap: 0.55rem;
+  }
+
+  .countdown-movie ol > li::before {
+    padding: 0.85rem 0 0 0.95rem;
+    font-size: 1.35rem;
+  }
+
+  .countdown-movie ol > li > p:first-child {
+    padding: 0.85rem 0.95rem 0.45rem 3.35rem !important;
+    font-size: 1rem;
+  }
+
+  .countdown-movie ol > li > iframe {
+    padding: 0.5rem 0.95rem 0.8rem 0.95rem !important;
+  }
 }
 
 /* --- COUNTDOWN CARD DESIGN --- */

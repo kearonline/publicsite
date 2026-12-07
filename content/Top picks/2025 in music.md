@@ -4,6 +4,8 @@ tags:
   - music
 published: 2025-12-31
 hideUpdated: true
+cssclasses:
+  - countdown
 ---
 
 <div class="countdown">
