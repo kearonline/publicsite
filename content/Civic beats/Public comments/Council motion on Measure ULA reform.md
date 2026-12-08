@@ -11,6 +11,7 @@ tags:
 aliases: []
 ---
 > [!notice] Message generated from Housing Action Coalition [call to action](https://actionnetwork.org/letters/measure-ula-pilot-program?source=direct_link&).
+
 > [!notice] Read the motion via the [City's LMS](https://lms.lacity.gov/files/26-0782).
 
 Dear Council President Harris-Dawson and Members of the City Council,
