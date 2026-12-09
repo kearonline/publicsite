@@ -1,12 +1,21 @@
 ---
-title: 2025 in music
+title: 2025 in music (tracks) | Derailed
+subtitle: DJ Kear's top tracks of 2025
 tags:
   - music
-published: 2025-12-31
-hideUpdated: true
 cssclasses:
-  - countdown
+  - derailed
+published: 2026-01-01
+hidePublished: true
 ---
+<!-- frontmatter is hidden -->
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+<div class="derailed-title"><img src="../static/derailed26.svg" class="inline-svg" alt="" aria-hidden="true" />DJ Kear's top tracks of 2025</div>
 
 <div class="countdown">
 

@@ -499,7 +499,7 @@ body:has(.embed-frame) .markdown-preview-view {
 .countdown-movie ol {
   list-style: none !important;
   padding-left: 0 !important;
-  margin-top: 1.75rem;
+  margin-top: 1.5rem;
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
@@ -673,7 +673,7 @@ body:has(.embed-frame) .markdown-preview-view {
 .countdown ol {
   list-style: none !important;
   padding-left: 0 !important;
-  margin-top: 1.75rem;
+  margin-top: 1.5rem;
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
@@ -707,6 +707,7 @@ body:has(.embed-frame) .markdown-preview-view {
   color: var(--secondary);
   line-height: 1.2;
   white-space: nowrap;
+  align-self: center;
 }
 
 /* Card Header: Track Title — Artist Name */
@@ -717,6 +718,7 @@ body:has(.embed-frame) .markdown-preview-view {
   font-size: 1.06rem;
   line-height: 1.35;
   color: var(--dark);
+  align-self: center;
 }
 
 .countdown ol > li > p:first-child strong {
@@ -727,6 +729,7 @@ body:has(.embed-frame) .markdown-preview-view {
   font-style: normal;
   font-variant: all-small-caps;
   letter-spacing: 0.04em;
+  font-size: 1.24rem;
   color: var(--darkgray);
 }
 
@@ -734,7 +737,7 @@ body:has(.embed-frame) .markdown-preview-view {
 .countdown ol > li > *:not(:first-child) {
   grid-column: 1 / -1;
   margin-top: 0.25rem;
-  margin-bottom: 0;
+  margin-bottom: 0.25rem;
   font-size: 0.95rem;
   line-height: 1.55;
   color: var(--darkgray);
@@ -750,7 +753,7 @@ body:has(.embed-frame) .markdown-preview-view {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 1.25rem;
-  margin-top: 1.75rem;
+  margin-top: 1.5rem;
 }
 
 .wrapped-card {
@@ -873,4 +876,100 @@ body:has(.embed-frame) .markdown-preview-view {
 .wrapped-section + .wrapped-section {
   padding-top: 0.75rem;
   border-top: 1px dashed color-mix(in srgb, var(--gray) 28%, transparent);
+}
+
+body:has(article.derailed),
+body:has(article.derailed) .page {
+  --light: #111111; /*. background */
+  --lightgray: var(--secondary); /* outlines */
+  --gray: var(--secondary); /* variables */
+  --darkgray: #aaaaaa; /* subtitle, secondary text, icons */
+  --dark: #dddddd; /* header */
+  --secondary: #c8fd49; /* text */
+  --tertiary: #555555; /* idk */
+  --highlight: #333333; /* highlight */
+
+  background-color: var(--light) !important;
+  color: var(--darkgray) !important;
+}
+
+/*   --light: #1a1a1a;
+  --lightgray: #dddddd;
+  --gray: #cccccc;
+  --darkgray: #dddddd;
+  --dark: #dddddd;
+  --secondary: #cccccc;
+  --tertiary: #cccccc;
+  --highlight: #2d6a58;
+*/
+
+.derailed ol > li::before {
+  font-family: 'Geist Mono' !important;
+}
+
+article.derailed {
+  font-family: 'Geist' !important;
+  letter-spacing: -0.03em;
+}
+
+.derailed ol>li>p:first-child em {
+  font-family: 'Geist Mono' !important;
+  letter-spacing: -0.03em;
+  margin-left: 2px;
+}
+
+/* --- DERAILED COUNTDOWN CARD BACKGROUNDS ONLY --- */
+.derailed .countdown ol > li {
+  background-color: var(--light);
+  font-family: 'Geist';
+}
+
+.derailed .countdown {
+  font-family: 'Geist';
+}
+
+body:has(article.derailed) .page-header .popover-hint {
+  display: none !important;
+}
+
+.inline-svg {
+  display: inline-block;
+  height: 1em;          /* Matches the font-size of the surrounding text */
+  width: auto;          /* Preserves the SVG's aspect ratio (or use width: 1em for square icons) */
+  vertical-align: -0.125em; /* Pulls the icon down slightly so it centers visually with the text */
+  fill: currentColor;   /* Inherits the text color automatically */
+  margin-top: 0;
+  margin-bottom: 0;
+  border-radius: 0 !important;
+  margin-right: 10;
+}
+
+.derailed-title {
+  font-size: var(--page-title-size, 1.75rem);
+  color: var(--secondary);
+}
+
+.derailed-word {
+  font-family: 'Commissioner';
+}
+
+.honmention ol > li::marker,
+.honmention ol > li::before {
+  content: none !important;
+  display: none !important;
+}
+
+.honmention ol > li {
+  gap: 0;
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+}
+
+.hm-text {
+  font-family: 'Geist Mono';
+  font-style: all-small-caps !important;
+  display: block;
+  grid-column: 1 / -1;
+  color: var(--secondary);
+  padding-top: 0.5rem;
 }

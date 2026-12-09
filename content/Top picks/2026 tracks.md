@@ -1,15 +1,54 @@
 ---
-title: 2026 in music
-subtitle: My 50 favorite tracks of the year
+title: 2026 in music (tracks) | Derailed
+subtitle: DJ Kear's top tracks of 2026
 tags:
   - music
 cssclasses:
-  - countdown
+  - derailed
 published: 2026-12-02
 ---
+<!-- frontmatter is hidden -->
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+</style> 
+
+<div class="derailed-title"><img src="../static/derailed26.svg" class="inline-svg" alt="" aria-hidden="true" />DJ Kear's top tracks of 2026</div>
+
+I went into making this year-end list trying to *not* overthink my selections, something that's really hard for me to do ever since I started making these back in 2019.
+
+I'd like to think I succeeded... somewhat. I often found myself too preoccupied to seek out as many new tracks as I usually do, and focusing much more on film, so this year's list comes with a few changes.
+
+The main list of tracks is limited to those I *did* hear ahead of time, not in the process of making the list, but all throughout the year. It's much shorter, more curated, and overall more representative of what I was able to listen to; many from artists I've featured before on these lists or my shows.
+
+A goal of my lists is always to facilitate discovery, not only for myself but for anyone who happens to go over my picks. To keep that going, I made a secondary list with songs I listened to for the first time in the process of going over the year's music. Full of picks from your favorite music outlets, as I can imagine, I've already found some gems I'm surprised I never got to hear. 
+
+Let's start with those. It's been a great year for all kinds of music... happy to share my picks as always and I hope you enjoy what you find here!
+
+<div class="countdown honmention">
+<span class="hm-text">THE TRACKS I DIDN'T GET TO...</span>
+<ol>
+<li>
+
+**"Rearrange"** *Hairpin*
+
+</li>
+<li>
+
+**"Hellbent"** *Naomi Scott*
+
+</li>
+<li>
+
+**"Kick Stones (The Boys)"** *Westside Cowboy*
+
+</li>
+</ol>
+</div>
 
 <div class="countdown">
-
+<span class="hm-text">...AND THE TRACKS I DID LISTEN TO...</span>
 <ol style="counter-reset: countdown-rank 51;">
 <li>
 
