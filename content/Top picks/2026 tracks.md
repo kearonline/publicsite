@@ -36,7 +36,27 @@ Let's start with those. It's been a great year for all kinds of music... happy t
 </li>
 <li>
 
+**"Nosedive"** *Man/Woman/Chainsaw*
+
+</li>
+<li>
+
+**"blood"** *mary in the chainsaw*
+
+</li>
+<li>
+
 **"Hellbent"** *Naomi Scott*
+
+</li>
+<li>
+
+**"Bitches Talk Shit"** *Sophia Stel*
+
+</li>
+<li>
+
+**"THE DEEP"** *Telenova*
 
 </li>
 <li>
