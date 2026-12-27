@@ -1,10 +1,10 @@
 ---
-title: 2026 in music (tracks) | Derailed
-subtitle: DJ Kear's top tracks of 2026
+title: Top tracks
+subtitle: DJ Kear's favorites in 2026
 tags:
   - music
 cssclasses:
-  - derailed
+  - derailedmusic
 published: 2026-12-02
 ---
 <!-- frontmatter is hidden -->
@@ -14,7 +14,7 @@ published: 2026-12-02
 @import url('https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
 </style> 
 
-<div class="derailed-title"><img src="../static/derailed26.svg" class="inline-svg" alt="" aria-hidden="true" />DJ Kear's top tracks of 2026</div>
+<div class="derailedmusic-title"><img src="../static/derailed26.svg" class="inline-svg" alt="" aria-hidden="true" />DJ Kear's top tracks of 2026</div>
 
 I went into making this year-end list trying to *not* overthink my selections, something that's really hard for me to do ever since I started making these back in 2019.
 

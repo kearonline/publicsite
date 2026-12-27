@@ -1,5 +1,5 @@
 ---
-title: Every Spotify Wrapped ever
+title: Spotify Wrapped (2016-present)
 tags:
   - music
 aliases: []

@@ -1,10 +1,10 @@
 ---
-title: 2025 in music (tracks) | Derailed
-subtitle: DJ Kear's top tracks of 2025
+title: Top tracks
+subtitle: DJ Kear's favorites of 2025
 tags:
   - music
 cssclasses:
-  - derailed
+  - derailedmusic
 published: 2026-01-01
 hidePublished: true
 ---

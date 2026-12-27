@@ -878,9 +878,11 @@ body:has(.embed-frame) .markdown-preview-view {
   border-top: 1px dashed color-mix(in srgb, var(--gray) 28%, transparent);
 }
 
-body:has(article.derailed),
-body:has(article.derailed) .page {
-  --light: #111111; /*. background */
+/* DERAILED MUSIC STYLE */
+
+body:has(article.derailedmusic),
+body:has(article.derailedmusic) .page {
+  --light: #1a1a1a; /*. background */
   --lightgray: var(--secondary); /* outlines */
   --gray: var(--secondary); /* variables */
   --darkgray: #aaaaaa; /* subtitle, secondary text, icons */
@@ -893,42 +895,30 @@ body:has(article.derailed) .page {
   color: var(--darkgray) !important;
 }
 
-/*   --light: #1a1a1a;
-  --lightgray: #dddddd;
-  --gray: #cccccc;
-  --darkgray: #dddddd;
-  --dark: #dddddd;
-  --secondary: #cccccc;
-  --tertiary: #cccccc;
-  --highlight: #2d6a58;
-*/
-
-.derailed ol > li::before {
+.derailedmusic ol > li::before {
   font-family: 'Geist Mono' !important;
 }
 
-article.derailed {
+article.derailedmusic {
   font-family: 'Geist' !important;
   letter-spacing: -0.03em;
 }
 
-.derailed ol>li>p:first-child em {
+.derailedmusic ol>li>p:first-child em {
   font-family: 'Geist Mono' !important;
   letter-spacing: -0.03em;
   margin-left: 2px;
 }
-
-/* --- DERAILED COUNTDOWN CARD BACKGROUNDS ONLY --- */
-.derailed .countdown ol > li {
+.derailedmusic .countdown ol > li {
   background-color: var(--light);
   font-family: 'Geist';
 }
 
-.derailed .countdown {
+.derailedmusic .countdown {
   font-family: 'Geist';
 }
 
-body:has(article.derailed) .page-header .popover-hint {
+body:has(article.derailedmusic) .page-header .popover-hint {
   display: none !important;
 }
 
@@ -944,12 +934,12 @@ body:has(article.derailed) .page-header .popover-hint {
   margin-right: 10;
 }
 
-.derailed-title {
+.derailedmusic-title {
   font-size: var(--page-title-size, 1.75rem);
   color: var(--secondary);
 }
 
-.derailed-word {
+.derailedmusic-word {
   font-family: 'Commissioner';
 }
 
@@ -972,4 +962,205 @@ body:has(article.derailed) .page-header .popover-hint {
   grid-column: 1 / -1;
   color: var(--secondary);
   padding-top: 0.5rem;
+}
+
+/* DERAILED MOVIE STYLE */
+
+body:has(article.derailedmovie),
+body:has(article.derailedmovie) .page {
+  --light: #1a1a1a; /*. background */
+  --lightgray: var(--secondary); /* outlines */
+  --gray: var(--secondary); /* variables */
+  --darkgray: #aaaaaa; /* subtitle, secondary text, icons */
+  --dark: #dddddd; /* header */
+  --secondary: #FF2E5B; /* text */
+  --tertiary: #555555; /* idk */
+  --highlight: #333333; /* highlight */
+
+  background-color: var(--light) !important;
+  color: var(--darkgray) !important;
+}
+
+.derailedmovie ol > li::before {
+  font-family: 'Geist Mono' !important;
+}
+
+article.derailedmovie {
+  font-family: 'Geist' !important;
+  letter-spacing: -0.03em;
+}
+
+.derailedmovie ol>li>p:first-child em {
+  font-family: 'Geist Mono' !important;
+  letter-spacing: -0.03em;
+  margin-left: 2px;
+}
+
+.derailedmovie .countdown ol > li {
+  background-color: var(--light);
+  font-family: 'Geist';
+}
+
+.derailedmovie .countdown {
+  font-family: 'Geist';
+}
+
+body:has(article.derailed) .page-header .popover-hint {
+  display: none !important;
+}
+
+body:has(article.derailedmovie) .page-header .popover-hint {
+  display: none !important;
+}
+
+body:has(article.derailedmusic) .page-header .popover-hint {
+  display: none !important;
+}
+
+.inline-svg {
+  display: inline-block;
+  height: 1em;          /* Matches the font-size of the surrounding text */
+  width: auto;          /* Preserves the SVG's aspect ratio (or use width: 1em for square icons) */
+  vertical-align: -0.125em; /* Pulls the icon down slightly so it centers visually with the text */
+  fill: currentColor;   /* Inherits the text color automatically */
+  margin-top: 0;
+  margin-bottom: 0;
+  border-radius: 0 !important;
+  margin-right: 10;
+}
+
+.derailedmovie-title {
+  font-size: var(--page-title-size, 1.75rem);
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.derailedmovie-subtitle {
+  font-size: var(--page-title-size, 1.25rem);
+  color: var(--secondary);
+}
+
+.derailedmovie-word {
+  font-family: 'Commissioner';
+}
+
+.nowplaying-header {
+  font-family: 'Jersey 20';
+  font-size: 1.5rem;
+  line-height: 0.75rem;
+  color: gold;
+  vertical-align: center;
+}
+
+.nowplaying-text {
+  font-family: 'Jersey 20 Charted';
+  color: gold;
+  font-size: 2.5rem;
+  letter-spacing: 1%;
+  text-transform: uppercase;
+  font-weight: 200;
+}
+
+.alist-wrapped {
+  margin-top: 1rem;
+}
+
+/* MOVIE CARDS */
+
+.derailed-movie-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.nowplaying-card {
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 4 / 3;
+  margin: 0 !important;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--gray) 32%, transparent);
+  background-color: var(--light);
+}
+
+.nowplaying-header,
+.nowplaying-footer {
+  flex: 0 0 auto;
+  padding: 0.6rem 0.85rem;
+  font-size: 1.5rem;
+  line-height: 1.35;
+  background-color: color-mix(in srgb, var(--lightgray) 80%, var(--light));
+}
+
+.nowplaying-header {
+  font-weight: 300;
+  color: var(--dark);
+  border-bottom: 1px solid color-mix(in srgb, var(--gray) 28%, transparent);
+}
+
+.nowplaying-body {
+  padding: 0.85rem;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: white;
+  background-color: (--light);
+}
+
+.nowplaying-footer {
+  border-top: 1px solid color-mix(in srgb, var(--gray) 28%, transparent);
+}
+
+/* Mobile: 1 column */
+@media all and (max-width: 800px) {
+  .derailed-movie-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.alist-list ol {
+  list-style: none !important;
+  padding-left: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.alist-list ol > li {
+  counter-increment: countdown-rank;
+  position: relative;
+  isolation: isolate; /* Traps internal z-index inside the card so numbers never bleed over menus */
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 7.1rem;
+  grid-template-rows: auto 1fr;
+  column-gap: 0.85rem;
+  row-gap: 0;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  text-transform: uppercase;
+  font-family: 'Geist Mono';
+  font-size: 1.25rem;
+  color: white;
+}
+
+/* Rank number (25 down to 1) — sits inside left card, below sticky header */
+.alist-list ol > li::before {
+  content: counter(countdown-rank);
+  grid-area: 1 / 1;
+  align-self: start;
+  justify-self: start;
+  position: relative;
+  z-index: 1;
+  padding-left: 0.85rem;
+  white-space: nowrap;
+  pointer-events: none;
+  font-family: 'Jersey 20' !important;
+  font-size: 1.75rem !important;
+  color: color-mix(in srgb, var(--lightgray) 80%, var(--light));
 }
