@@ -69,7 +69,7 @@ Let's start with those. It's been a great year for all kinds of music... happy t
 
 <div class="countdown">
 <span class="hm-text">...AND THE TRACKS I DID LISTEN TO...</span>
-<ol style="counter-reset: countdown-rank 50;">
+<ol style="counter-reset: countdown-rank 51;">
 <li>
 
 **"DIRTY TECH"** *Kim Gordon*
@@ -98,11 +98,6 @@ Let's start with those. It's been a great year for all kinds of music... happy t
 <li>
 
 **"Everything I Wanted"** *Evan Honer*
-
-</li>
-<li>
-
-**"On Wires"** *Carly Rae Jepsen*
 
 </li>
 <li>
