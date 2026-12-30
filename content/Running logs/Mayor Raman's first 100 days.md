@@ -6,8 +6,12 @@ tags:
 published: 2026-11-07
 alias: first-100-days
 ---
-<iframe class="embed-frame" src="https://gdoc.pub/doc/e/2PACX-1vQ0hElZgHMrJp_DgtSbqynEMHl_MVYhzbJpGyT4jnXx8RjL3S4m802hgx7mDRXCtOhwpDyTIp1nYP9I"></iframe>
+<iframe 
+  class="embed-frame" 
+  src="https://airtable.com/embed/appYeNAhheYrFui8R/shr3H9QwVyu0Qdn7g?viewControls=on" frameborder="0"
+  loading="lazy"
+  style="background: transparent; border: 1px solid #ccc;"></iframe>
 
 <div class="tool-banner">
-  If this doesn't work, <a href="https://docs.google.com/document/d/e/2PACX-1vQ0hElZgHMrJp_DgtSbqynEMHl_MVYhzbJpGyT4jnXx8RjL3S4m802hgx7mDRXCtOhwpDyTIp1nYP9I/pub" target="_blank" rel="noopener">open the document</a> directly.
+  If this doesn't work, <a href="https://airtable.com/embed/appYeNAhheYrFui8R/shr3H9QwVyu0Qdn7g?viewControls=on" target="_blank" rel="noopener" data-router-ignore>open the document</a> directly. This is updated live via Airtable.
 </div>

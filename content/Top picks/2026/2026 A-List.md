@@ -1,6 +1,7 @@
 ---
 title: A-List recap
 subtitle: The Kearlog's 2026 at the movies
+draft: true
 tags:
   - music
 cssclasses:
