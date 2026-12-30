@@ -1,6 +1,6 @@
 ---
 title: Top tracks
-subtitle: DJ Kear's favorites in 2026
+subtitle: DJ Kear's favorites of 2026
 tags:
   - music
 cssclasses:
@@ -137,6 +137,11 @@ Let's start with those. It's been a great year for all kinds of music... happy t
 </li>
 <li>
 
+**"STORM"** *GENER8ION, Yung Lean*
+
+</li>
+<li>
+
 **"Cahokia"** *Greg Freeman*
 
 </li>
@@ -162,17 +167,17 @@ Let's start with those. It's been a great year for all kinds of music... happy t
 </li>
 <li>
 
-**"STORM"** *GENER8ION, Yung Lean*
-
-</li>
-<li>
-
 **"Danceteria"** *Madonna*
 
 </li>
 <li>
 
 **"Where Is Gone?"** *Fontaines D.C., ROSALÍA*
+
+</li>
+<li>
+
+**"We Might As Well Be Strangers"** *Weezer, Wednesday*
 
 </li>
 <li>
@@ -222,7 +227,7 @@ Let's start with those. It's been a great year for all kinds of music... happy t
 </li>
 <li>
 
-**"Youre Gonna Need A Little Music"** *Yard Act*
+**"You're Gonna Need A Little Music"** *Yard Act*
 
 </li>
 <li>
@@ -252,7 +257,7 @@ Let's start with those. It's been a great year for all kinds of music... happy t
 </li>
 <li>
 
-**"We Might As Well Be Strangers"** *Weezer, Wednesday*
+**"On Wires"** *Carly Rae Jepsen*
 
 </li>
 <li>
