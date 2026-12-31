@@ -13,5 +13,5 @@ alias: first-100-days
   style="background: transparent; border: 1px solid #ccc;"></iframe>
 
 <div class="tool-banner">
-  If this doesn't work, <a href="https://airtable.com/embed/appYeNAhheYrFui8R/shr3H9QwVyu0Qdn7g?viewControls=on" target="_blank" rel="noopener" data-router-ignore>open the document</a> directly. This is updated live via Airtable.
+  If this doesn't work, <a href="https://airtable.com/embed/appYeNAhheYrFui8R/shriETul9SvOAjhF5" target="_blank" rel="noopener" data-router-ignore>open the document</a> directly. This is updated live via Airtable.
 </div>
